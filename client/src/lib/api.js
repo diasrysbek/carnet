@@ -1,5 +1,5 @@
 export async function api(path, { method = 'GET', body } = {}) {
-  const r = await fetch('/api' + path, {
+  const r = await fetch(import.meta.env.VITE_API_URL + '/api' + path, {
     method, credentials: 'include',
     headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'fetch' },
     body: body ? JSON.stringify(body) : undefined,

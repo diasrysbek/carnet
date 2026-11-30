@@ -7,9 +7,17 @@ import { wrap, requireAuth, secret, LANGS } from '../middleware.js';
 import { getCurrentPath } from '../services/paths.js';
 
 const r = Router();
+
+const cookieOpts = () => ({
+  httpOnly: true,
+  secure: process.env.NODE_ENV === 'production',
+  sameSite: process.env.NODE_ENV === 'production' ? 'none' : 'lax',
+});
+
 const setCookie = (res, id) =>
   res.cookie('token', jwt.sign({ sub: id }, secret(), { expiresIn: '7d' }), {
-    httpOnly: true, sameSite: 'lax', secure: process.env.NODE_ENV === 'production', maxAge: 7 * 86400000,
+    ...cookieOpts(),
+    maxAge: 7 * 86400000,
   });
 
 r.post('/register', wrap(async (req, res) => {
@@ -36,7 +44,10 @@ r.post('/login', wrap(async (req, res) => {
   res.json({ user: { id: u.id, email: u.email, language: u.language } });
 }));
 
-r.post('/logout', (req, res) => { res.clearCookie('token'); res.json({ ok: true }); });
+r.post('/logout', (req, res) => {
+  res.clearCookie('token', cookieOpts());
+  res.json({ ok: true });
+});
 
 r.get('/me', requireAuth, wrap(async (req, res) => {
   const { rows: [user] } = await q('SELECT id,email,language FROM users WHERE id=$1', [req.userId]);
