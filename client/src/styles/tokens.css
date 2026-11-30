@@ -1,0 +1,35 @@
+:root {
+  /* тёмная тема: глубокий сине-зелёный, не чёрный */
+  --bg: #0F1B26;
+  --surface: #17283A;
+  --surface-2: #203750;
+  --line: #2F4963;
+  --line-strong: #5C7691;
+  --text: #EAF2F8;
+  --muted: #A3B7CB;
+  --accent: #46D39A;
+  --accent-dark: #2A9F73;
+  --accent-tint: #143B38;
+  --on-accent: #062A1E;
+  --link: #7CC4FF;
+  --reward: #FFC857;
+  --reward-tint: #3A2F14;
+  --danger: #FF8A8A;
+  --danger-tint: #3B2029;
+
+  /* капибара Капи */
+  --capy-fur: #B9824F;
+  --capy-fur-dark: #8A5A32;
+  --capy-belly: #E8C79F;
+  --capy-nose: #4A2C1A;
+  --capy-eye: #241510;
+
+  --font-head: "Literata Variable", Literata, Georgia, serif;
+  --font-body: "Golos Text Variable", "Golos Text", system-ui, sans-serif;
+  --lh-serif: 1.6;
+  --lh-sans: 1.5;
+  --measure: 72ch;
+  --lesson-width: 680px;
+  --tap: 48px;
+  --t-fast: 140ms;
+}

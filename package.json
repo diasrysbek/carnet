@@ -1,0 +1,16 @@
+{
+  "name": "frenchapp",
+  "private": true,
+  "type": "module",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev": "concurrently -n api,web \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "NODE_ENV=production npm run start -w server",
+    "db:migrate": "npm run migrate -w server",
+    "db:seed": "npm run seed -w server",
+    "test": "node --test server/tests/*.test.js && node scripts/check-locales.mjs",
+    "check:locales": "node scripts/check-locales.mjs"
+  },
+  "devDependencies": { "concurrently": "^8.2.2" }
+}

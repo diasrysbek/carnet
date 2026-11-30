@@ -1,0 +1,378 @@
+{
+  "app": {
+    "name": "Carnet"
+  },
+  "common": {
+    "start": "Start lesson",
+    "check": "Check",
+    "next": "Next",
+    "save": "Save",
+    "language": "Language",
+    "loading": "Loading",
+    "finish": "Finish",
+    "reset": "Reset",
+    "listen": "Listen",
+    "back": "Back"
+  },
+  "nav": {
+    "route": "Route",
+    "vocab": "Cards",
+    "profile": "Profile",
+    "progress": "Progress",
+    "levelAria": "Your level {{level}}, goal {{target}}, {{value}}% done",
+    "words": "My words",
+    "grammar": "Grammar"
+  },
+  "auth": {
+    "loginTitle": "Log in",
+    "registerTitle": "Create your account",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "At least 8 characters",
+    "register": "Create account",
+    "login": "Log in",
+    "logout": "Log out",
+    "toLogin": "I already have an account",
+    "toRegister": "Create an account"
+  },
+  "onboarding": {
+    "steps": {
+      "language": "Language",
+      "knowledge": "Level",
+      "goal": "Goal",
+      "route": "Route"
+    },
+    "languageTitle": "Which language do you prefer for learning?",
+    "knowledgeTitle": "How much French do you know?",
+    "knowledge": {
+      "none": "Nothing at all",
+      "few": "A few words",
+      "simple": "I understand simple phrases",
+      "test": "I want to take a test"
+    },
+    "testProgress": "Question {{n}} of {{total}}",
+    "testResult": "Your level: {{level}}",
+    "suggestA0": "Shall we start from scratch? It will feel calmer.",
+    "startA0": "Start from A0",
+    "keepLevel": "Stay at {{level}}",
+    "goalTitle": "Why do you want French?",
+    "goal": {
+      "travel": "Travel",
+      "work": "Work",
+      "study": "Study",
+      "move": "Moving abroad",
+      "family": "Talking with family",
+      "media": "Films and music",
+      "fluent": "Full fluency",
+      "interest": "Just curious",
+      "other": "Other"
+    },
+    "goalOtherPlaceholder": "Tell us in a few words",
+    "build": "Build my route",
+    "building": "Building your route"
+  },
+  "dashboard": {
+    "title": "My route to {{level}}",
+    "percent": "{{value}}%",
+    "lessons_one": "{{count}} lesson",
+    "lessons_other": "{{count}} lessons",
+    "minutes": "{{count}} min",
+    "remaining": "About {{minutes}} min to your goal",
+    "today": "Today",
+    "todayEmpty": "Nothing planned for today. Add a text of your own.",
+    "cardsDue_one": "{{count}} card to review",
+    "cardsDue_other": "{{count}} cards to review",
+    "tier": {
+      "first": "first",
+      "later": "later",
+      "full": "for full fluency"
+    },
+    "passedOn": "Passed on {{date}}",
+    "retry": "Worth repeating",
+    "goalTitle": "Goal for today",
+    "goalXp": "{{xp}} of {{goal}} points",
+    "goalHint": "A lesson gives 15 points, a reviewed card 1 point."
+  },
+  "lesson": {
+    "meta": "{{level}}, {{count}} min",
+    "correct": "Correct",
+    "wrong": "Not quite",
+    "rightAnswer": "Right answer: {{answer}}",
+    "notReady": "Exercises for this lesson are still being prepared.",
+    "type": {
+      "choice": "Choose an option",
+      "fill": "Fill in the word",
+      "build": "Build the phrase",
+      "listen": "Listen and choose"
+    },
+    "buildEmpty": "Tap the words to build the phrase",
+    "fallbackLang": "Explanations are shown in English because your language is not available yet",
+    "pronNote": "Pronunciation is written in English-style spelling and is approximate. Tap the speaker icon to hear real French.",
+    "listenPlay": "Listen"
+  },
+  "translation": {
+    "needsReview": "Translation awaiting review"
+  },
+  "vocab": {
+    "title": "Cards",
+    "empty": "No cards due today",
+    "showAnswer": "Show answer",
+    "again": "Again",
+    "hard": "Hard",
+    "good": "Good",
+    "easy": "Easy",
+    "due_one": "To review: {{count}}",
+    "due_other": "To review: {{count}}",
+    "allDone": "All done for today",
+    "modeFlip": "Flip",
+    "modeChoose": "Choose",
+    "chooseTitle": "Choose the translation",
+    "progress": "{{done}} of {{total}}",
+    "finished": "Done",
+    "reviewedCount": "Cards reviewed: {{count}}",
+    "chooseNeed": "Choice mode needs at least 4 cards",
+    "backToRoute": "Back to the route",
+    "modeDictation": "Dictation",
+    "dictationHint": "Listen to the word and type it in French",
+    "typeHere": "Type in French",
+    "accents": "French letters",
+    "dictOk": "Correct!",
+    "dictAccent": "Almost! Check the accents. Correct: {{word}}",
+    "dictWrong": "Correct: {{word}}"
+  },
+  "profile": {
+    "title": "Profile",
+    "language": "Interface and explanation language",
+    "goal": "Goal",
+    "level": "Your level: {{level}}",
+    "saved": "Saved",
+    "rebuild": "Changing your goal rebuilds the route. Completed lessons are kept."
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again",
+    "auth": {
+      "invalid_credentials": "Wrong email or password",
+      "email_taken": "This email is already registered",
+      "weak_password": "Password must be at least 8 characters",
+      "invalid_email": "Check your email address",
+      "required": "Please log in first",
+      "csrf": "Request rejected"
+    },
+    "sources": {
+      "not_french": "The text does not look like French",
+      "too_short": "The text is too short"
+    },
+    "lesson": {
+      "not_found": "Lesson not found"
+    },
+    "onboarding": {
+      "incomplete": "Choose your level and goal first",
+      "bad_answer": "Invalid answer",
+      "bad_level": "Invalid level"
+    },
+    "goal": {
+      "bad_type": "Invalid goal"
+    }
+  },
+  "progress": {
+    "title": "My progress",
+    "toGoal": "To your {{level}} goal: {{value}}%",
+    "levelDone": "{{done}} of {{total}}",
+    "statsTitle": "Summary",
+    "lessons": "Lessons completed: {{count}}",
+    "avg": "Average score: {{value}}%",
+    "minutes": "Study time: {{count}} min",
+    "cards": "Cards learned: {{learned}} of {{total}}",
+    "activity": "Last 14 days",
+    "activityHint": "A tick marks the days you studied.",
+    "weak": "Worth repeating",
+    "weakEmpty": "No weak spots",
+    "badgesTitle": "Badges"
+  },
+  "mascot": {
+    "name": "Capi",
+    "welcome": "Bonjour! I’m Capi. Let’s learn French together!",
+    "praise": [
+      "Great!",
+      "Correct!",
+      "Keep it up!",
+      "Bravo!",
+      "Super, let’s go on!"
+    ],
+    "encourage": [
+      "No worries! Mistakes help you learn.",
+      "Not a problem, you’ll get it next time!",
+      "Remember the right answer and you’ll nail it."
+    ],
+    "greet": [
+      "Bonjour! Ready for today’s lesson?",
+      "Hi! Let’s study together.",
+      "Bonjour! One lesson is a big step."
+    ],
+    "done": [
+      "Lesson complete! Well done!",
+      "Another station behind you!",
+      "The stamp is yours, keep going!"
+    ],
+    "onboard": {
+      "language": "Hi! Pick the language you like to learn in.",
+      "knowledge": "Don’t worry, we’ll start from your level.",
+      "test": "Answer as best you can, it’s not an exam.",
+      "result": "Great work! Now let’s pick a goal.",
+      "goal": "Tell me why you want French and I’ll plan your route."
+    },
+    "cardsDone": "Today’s cards are done. Great work!",
+    "cardsEmpty": "Nothing to review yet. Finish a lesson and new cards will appear.",
+    "progress": {
+      "start": "Everything is ahead. Take your first lesson!",
+      "go": "You’re on your way, keep going!",
+      "done": "Goal reached! Bravo!"
+    },
+    "goalDone": "Today’s goal is done! Rest or keep going."
+  },
+  "words": {
+    "title": "My words",
+    "intro": "Add your own words: one by one or from a French text.",
+    "addTitle": "Add a word",
+    "front": "French word",
+    "back": "Translation",
+    "example": "Example (optional)",
+    "add": "Add",
+    "textTitle": "Words from a text",
+    "textIntro": "Paste a French text: we find the words and you add the translation. Words from our lessons are filled in for you.",
+    "textLabel": "French text",
+    "find": "Find words",
+    "translation": "Translation",
+    "addFound": "Add to cards",
+    "added": "Cards added: {{count}}",
+    "nothingNew": "No new words found",
+    "privacy": "The text is not stored anywhere: only the words you choose and short examples go into your cards.",
+    "mine": "My cards",
+    "empty": "No words of your own yet",
+    "delete": "Delete"
+  },
+  "badges": {
+    "first_lesson": {
+      "title": "First lesson",
+      "desc": "First lesson completed"
+    },
+    "five_lessons": {
+      "title": "Five lessons",
+      "desc": "5 lessons completed"
+    },
+    "ten_lessons": {
+      "title": "Ten lessons",
+      "desc": "10 lessons completed"
+    },
+    "perfect": {
+      "title": "No mistakes",
+      "desc": "A lesson without a single mistake"
+    },
+    "a0_done": {
+      "title": "Level zero",
+      "desc": "All A0 lessons completed"
+    },
+    "ten_cards": {
+      "title": "Ten words",
+      "desc": "10 words in your cards"
+    },
+    "learned_ten": {
+      "title": "Strong memory",
+      "desc": "10 words learned for the long term"
+    },
+    "week": {
+      "title": "Five days",
+      "desc": "Studied 5 of the last 14 days"
+    }
+  },
+  "grammar": {
+    "title": "Grammar",
+    "intro": "Short rules with examples. Tap the speaker icon to hear an example.",
+    "topics": [
+      {
+        "title": "Articles",
+        "text": "In French a noun almost always has an article. Definite: le (masc.), la (fem.), les (plural). Indefinite: un, une, des. Before a vowel le and la become l’.",
+        "examples": [
+          {
+            "fr": "le café, un café",
+            "tr": "the coffee, a coffee"
+          },
+          {
+            "fr": "l'ami, une amie",
+            "tr": "the friend, a (female) friend"
+          }
+        ]
+      },
+      {
+        "title": "The verb être (to be)",
+        "text": "The most useful verb: je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Jobs and nationalities have no article.",
+        "examples": [
+          {
+            "fr": "Je suis étudiant.",
+            "tr": "I am a student."
+          },
+          {
+            "fr": "Nous sommes à Paris.",
+            "tr": "We are in Paris."
+          }
+        ]
+      },
+      {
+        "title": "The verb avoir (to have)",
+        "text": "j’ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. French uses avoir for age.",
+        "examples": [
+          {
+            "fr": "J'ai deux frères.",
+            "tr": "I have two brothers."
+          },
+          {
+            "fr": "Il a dix ans.",
+            "tr": "He is ten years old."
+          }
+        ]
+      },
+      {
+        "title": "Negation",
+        "text": "Negation goes around the verb: ne + verb + pas. Before a vowel ne becomes n’.",
+        "examples": [
+          {
+            "fr": "Je ne parle pas russe.",
+            "tr": "I do not speak Russian."
+          },
+          {
+            "fr": "Je n'ai pas faim.",
+            "tr": "I am not hungry."
+          }
+        ]
+      },
+      {
+        "title": "The past (passé composé)",
+        "text": "It is built like this: avoir (or être) + participle. Most verbs take avoir: j’ai mangé. Verbs of movement often take être: je suis allé.",
+        "examples": [
+          {
+            "fr": "Hier, j'ai visité un musée.",
+            "tr": "Yesterday I visited a museum."
+          },
+          {
+            "fr": "Elle est allée au cinéma.",
+            "tr": "She went to the cinema."
+          }
+        ]
+      },
+      {
+        "title": "The near future",
+        "text": "Aller + infinitive: je vais manger, “I am going to eat”. Use it for things that will happen soon.",
+        "examples": [
+          {
+            "fr": "Je vais manger.",
+            "tr": "I am going to eat."
+          },
+          {
+            "fr": "Il va pleuvoir.",
+            "tr": "It is going to rain."
+          }
+        ]
+      }
+    ]
+  }
+}
