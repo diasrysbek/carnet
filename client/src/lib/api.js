@@ -1,5 +1,8 @@
+// В продакшене запросы идут на тот же домен, Netlify проксирует /api на Render.
+const base = import.meta.env.DEV ? (import.meta.env.VITE_API_URL || 'http://localhost:3001') : '';
+
 export async function api(path, { method = 'GET', body } = {}) {
-  const r = await fetch(import.meta.env.VITE_API_URL + '/api' + path, {
+  const r = await fetch(base + '/api' + path, {
     method, credentials: 'include',
     headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'fetch' },
     body: body ? JSON.stringify(body) : undefined,
